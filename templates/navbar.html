@@ -1,0 +1,17 @@
+<nav class="navbar">
+  <div class="nav-logo">
+    <a href="{{ url_for('home') }}" style="text-decoration: none; color: #2b6cb0;">
+      📝 NotesApp
+    </a>
+  </div>
+
+  <div class="nav-links">
+    {% if 'user_id' in session %}
+      <a href="{{ url_for('dashboard') }}">Dashboard</a>
+      <a href="{{ url_for('logout') }}" class="btn-logout">Logout</a>
+    {% else %}
+      <a href="{{ url_for('login') }}">Login</a>
+      <a href="{{ url_for('register') }}">Register</a>
+    {% endif %}
+  </div>
+</nav>

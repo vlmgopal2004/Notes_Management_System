@@ -1,0 +1,131 @@
+.dashboard-section {
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #4a6fa5, #6c8cc4);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 2rem;
+}
+
+.logout-btn {
+  background: #fff;
+  color: #4a6fa5;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.logout-btn:hover {
+  background: #f0f3f8;
+  transform: scale(1.05);
+}
+
+.note-create {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  padding: 30px;
+  border-radius: 16px;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.note-create h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.note-create form {
+  display: flex;
+  flex-direction: column;
+}
+
+.note-create input[type="text"],
+.note-create textarea {
+  padding: 15px;
+  border-radius: 10px;
+  border: none;
+  resize: none;
+  font-size: 1rem;
+  margin-bottom: 15px;
+  background: rgba(255,255,255,0.3);
+  color: #fff;
+}
+
+.note-create input::placeholder,
+.note-create textarea::placeholder {
+  color: rgba(255,255,255,0.8);
+}
+
+.note-create button {
+  align-self: flex-end;
+  background: #fff;
+  color: #4a6fa5;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.notes-container {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+}
+
+.note-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  border-radius: 12px;
+  padding: 20px;
+  color: #fff;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.note-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.note-card:hover {
+  transform: scale(1.02);
+}
+
+.note-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.note-actions a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+.note-actions a:hover {
+  color: #dfe6f1;
+}
+
+.no-notes {
+  text-align: center;
+  color: #fff;
+  font-size: 1.2rem;
+}

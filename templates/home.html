@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block title %}Welcome | Notes Management{% endblock %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/home.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="hero-text">
+        <h1>Welcome to <span>Notes Management System</span></h1>
+        <p>
+            Your personal and secure platform to organize, manage, and access your notes anytime, anywhere.  
+            Stay productive and never lose your ideas again!
+        </p>
+    </div>
+</section>
+
+<section class="features">
+    <h2>Why Choose NotesApp?</h2>
+    <div class="feature-grid">
+        <div class="feature-card">
+            <h3>📝 Easy Note Management</h3>
+            <p>Create, update, and delete notes effortlessly in a beautiful interface.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🔒 Secure & Private</h3>
+            <p>Your notes are stored securely — only you can access them.</p>
+        </div>
+        <div class="feature-card">
+            <h3>☁️ Cloud Access</h3>
+            <p>Access your notes anywhere, on any device, at any time.</p>
+        </div>
+        <div class="feature-card">
+            <h3>🎯 Organized & Searchable</h3>
+            <p>Find your notes easily with tags, search, and categories.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}

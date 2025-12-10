@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block title %}Dashboard - NotesApp{% endblock %}
+{% block extra_css %}
+<link rel="stylesheet" href="{{ url_for('static', filename='css/dashboard.css') }}">
+{% endblock %}
+
+{% block content %}
+<section class="dashboard-section">
+  <div class="dashboard-header">
+    <h1>Welcome, {{ username }} 👋</h1>
+  </div>
+
+  <div class="note-create">
+    <h2>Create a New Note 📝</h2>
+    <form method="POST" action="{{ url_for('create_note') }}">
+      <input type="text" name="title" placeholder="Enter note title" required>
+      <textarea name="content" placeholder="Write your note here..." required></textarea>
+      <button type="submit">Add Note</button>
+    </form>
+  </div>
+
+  <div class="notes-container">
+    {% if notes %}
+      {% for note in notes %}
+      <div class="note-card">
+        <h3>{{ note.title }}</h3>
+        <p>{{ note.content }}</p>
+        <div class="note-actions">
+          <a href="{{ url_for('edit_note', note_id=note.id) }}">✏️ Edit</a>
+          <a href="{{ url_for('delete_note', note_id=note.id) }}" onclick="return confirm('Delete this note?');">🗑 Delete</a>
+        </div>
+      </div>
+      {% endfor %}
+    {% else %}
+      <p class="no-notes">You have no notes yet. Start writing!</p>
+    {% endif %}
+  </div>
+</section>
+{% endblock %}

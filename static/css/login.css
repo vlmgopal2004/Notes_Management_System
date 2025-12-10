@@ -1,0 +1,107 @@
+/* ===== Login Page Styles ===== */
+
+.login-section {
+  height: 100vh;
+  background: linear-gradient(135deg, #4a6fa5, #6c8cc4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.login-box {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border-radius: 16px;
+  padding: 40px 50px;
+  max-width: 420px;
+  width: 100%;
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.login-header h1 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.login-header p {
+  font-size: 1rem;
+  color: #e3e9f5;
+}
+
+.login-form .form-group {
+  margin-bottom: 20px;
+}
+
+.login-form label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: #f0f3f8;
+}
+
+.login-form input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: rgba(255, 255, 255, 0.25);
+  color: #fff;
+  font-size: 1rem;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.login-form input::placeholder {
+  color: #e0e0e0;
+}
+
+.login-form input:focus {
+  background: rgba(255, 255, 255, 0.4);
+  transform: scale(1.02);
+}
+
+.btn-login {
+  width: 100%;
+  padding: 12px;
+  background-color: #ffffff;
+  color: #4a6fa5;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.btn-login:hover {
+  background-color: #f0f2f8;
+  transform: scale(1.03);
+}
+
+.register-text {
+  text-align: center;
+  margin-top: 20px;
+  color: #dfe6f1;
+}
+
+.register-text a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.register-text a:hover {
+  color: #cfd9f3;
+}
